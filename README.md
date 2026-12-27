@@ -12,8 +12,8 @@ Free QR code generator at [zenithqr.com](https://zenithqr.com). Custom codes tes
 - Bulk QR code generation
 - API access
 - 426 frames
-- Privacy-focused analytics — no IP tracking
-- Scan-tested, print-ready custom codes with your colours, logo and frame
+- Privacy focused analytics with no IP tracking
+- Scan tested, print ready custom codes with your colours, logo and frame
 
 ### Links
 
@@ -24,4 +24,5 @@ Free QR code generator at [zenithqr.com](https://zenithqr.com). Custom codes tes
 - Pinterest: https://www.pinterest.com/zenithqr/
 - Instagram: https://www.instagram.com/zenithqrcodes/
 - TikTok: https://www.tiktok.com/@zenithqrcodes
+- Threads: https://www.threads.com/@zenithqrcodes
 - Product Hunt: https://www.producthunt.com/@zenithqr
