@@ -1,16 +1,27 @@
-## Hi there 👋
+# ZenithQR
 
-<!--
-**zenithqr/zenithqr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Think Beyond the QR Code
 
-Here are some ideas to get you started:
+Smarter Connections. Greater Possibilities.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Free QR code generator at [zenithqr.com](https://zenithqr.com). Custom codes tested to scan before you print. Free static codes never expire. No sign up needed.
+
+### Features
+
+- Dynamic QR codes you can edit after printing
+- Bulk QR code generation
+- API access
+- 426 frames
+- Privacy-focused analytics — no IP tracking
+- Scan-tested, print-ready custom codes with your colours, logo and frame
+
+### Links
+
+- Website: https://zenithqr.com
+- Facebook: https://www.facebook.com/zenithqrcodes
+- YouTube: https://www.youtube.com/@zenithqrcodes
+- Bluesky: https://bsky.app/profile/zenithqr.bsky.social
+- Pinterest: https://www.pinterest.com/zenithqr/
+- Instagram: https://www.instagram.com/zenithqrcodes/
+- TikTok: https://www.tiktok.com/@zenithqrcodes
+- Product Hunt: https://www.producthunt.com/@zenithqr
